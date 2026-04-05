@@ -6,11 +6,11 @@ A production-ready financial management backend built with Java 17 and Spring Bo
 
 ## 🚀 Features
 
-* **JWT Authentication** – Stateless authentication using a secure 256-bit secret key
-* **Role-Based Access Control (RBAC)** – Supports ADMIN, ANALYST, and VIEWER roles
-* **Financial Analytics** – Real-time income vs expense tracking and monthly trends
-* **PostgreSQL Integration** – Reliable storage with soft delete support for history
-* **Swagger UI** – Interactive API documentation for easy testing
+* **JWT Authentication** – Stateless authentication using a secure 256-bit secret key.
+* **Role-Based Access Control (RBAC)** – Supports ADMIN, ANALYST, and VIEWER roles.
+* **Financial Analytics** – Real-time income vs expense tracking and monthly trends.
+* **PostgreSQL Integration** – Reliable storage with soft delete support for history.
+* **Swagger UI** – Interactive API documentation for easy testing.
 
 ---
 
